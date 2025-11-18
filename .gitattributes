@@ -1,0 +1,2 @@
+data/WS-DREAM2/rtdata.txt filter=lfs diff=lfs merge=lfs -text
+data/WS-DREAM2/tpdata.txt filter=lfs diff=lfs merge=lfs -text
